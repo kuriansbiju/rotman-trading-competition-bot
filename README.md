@@ -6,6 +6,8 @@ An automated trading bot I designed and built (AI-assisted, in Python) for the
 **Positive Equity**, November 2026. It was the bot both members of my team
 traded with, each on our own account.
 
+**Our team placed 21st of 94 teams from across the UK and Ireland (top quarter).**
+
 > This repository is a write-up of the project's results and engineering.
 > The source code and the trading strategy are deliberately not published.
 
@@ -18,6 +20,7 @@ traded with, each on our own account.
 
 | Official competition heats | My account | Teammate's account | Team |
 |---|---|---|---|
+| Final placing | | | **21st of 94 teams** |
 | Profitable heats | **16 of 16** | **16 of 16** | **32 of 32** |
 | Total trading P&L (simulated) | $726K | $817K | **$1.54M** |
 | Average per heat | $45K | $51K | $48K |
